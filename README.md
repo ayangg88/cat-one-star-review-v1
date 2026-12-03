@@ -18,6 +18,7 @@ The program creates `/output` if needed, writes the review to `/output/entry.txt
 ## Why one star
 
 The home office has everything a cat needs, except a human who understands who owns it.
+The final word turns an interrupted meeting into the cat's triumphant performance review.
 
 Referral code: `ye9vf8mj`
 

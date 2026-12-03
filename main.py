@@ -1,4 +1,8 @@
-"""Write a house cat's one-star review of its human's home office."""
+"""Write a house cat's one-star review of its human's home office.
+
+Validate before touching the output path, then preserve the review's exact
+UTF-8 bytes without adding a newline or depending on platform line endings.
+"""
 
 from pathlib import Path
 
